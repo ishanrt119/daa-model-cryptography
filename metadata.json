@@ -1,0 +1,5 @@
+{
+  "name": "N-Queens Cryptographic Cipher Visualizer",
+  "description": "An interactive educational web app that visualizes the N-Queens problem, generates cryptographic keys from solutions, and uses those keys to encrypt and decrypt messages.",
+  "requestFramePermissions": []
+}
